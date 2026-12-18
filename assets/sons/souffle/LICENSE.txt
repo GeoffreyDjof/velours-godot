@@ -1,0 +1,8 @@
+Fichier : souffle.ogg
+Auteur : harleto
+URL : https://freesound.org/people/harleto/sounds/207116/
+Licence : CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Source : 207116.mp3
+Adaptation : extrait, filtrage, mixage et conversion Ogg Vorbis.
+SHA-256 : 52b8b641716bda6c98da30c86a3904bf10f990ad25e87b06627b37cfe9239ea1

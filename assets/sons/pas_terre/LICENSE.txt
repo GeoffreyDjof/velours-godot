@@ -1,0 +1,8 @@
+Fichier : pas_terre.ogg
+Auteur : Kenney
+URL : https://kenney.nl/assets/impact-sounds
+Licence : CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Source : footstep_carpet_000.ogg
+Adaptation : extrait, filtrage, mixage et conversion Ogg Vorbis.
+SHA-256 : 5bd80a97e00bb6ae7b4d90a4fa3d1fe6f572532bd9fc8bb11b84dbf69836b890

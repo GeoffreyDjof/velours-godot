@@ -1,0 +1,8 @@
+Fichier : pas_herbe.ogg
+Auteur : Kenney
+URL : https://kenney.nl/assets/impact-sounds
+Licence : CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Source : footstep_grass_000.ogg
+Adaptation : extrait, filtrage, mixage et conversion Ogg Vorbis.
+SHA-256 : acca9ec5c4fc97f6c7368ac021be00fadc6e99fcd9281d7c72bc85d45ab8d149

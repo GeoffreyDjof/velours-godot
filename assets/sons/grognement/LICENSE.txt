@@ -1,0 +1,8 @@
+Fichier : grognement.ogg
+Auteur : crueltyinc
+URL : https://opengameart.org/content/little-grunts
+Licence : CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Source : littlegrunts.ogg
+Adaptation : extrait, filtrage, mixage et conversion Ogg Vorbis.
+SHA-256 : 9a3e3ea4d94eaff107b23ff1e68bcc5b0ac3e1f01f60d7e73a218f7aada07d0e

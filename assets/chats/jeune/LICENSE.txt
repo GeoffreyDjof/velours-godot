@@ -1,0 +1,9 @@
+Velours 3D — Jeune
+Création originale de l’équipe Velours 3D, générée dans Blender à partir
+du générateur de Miso (CC0). Aucun élément tiers.
+
+SPDX-License-Identifier: CC0-1.0
+Les auteurs placent le modèle, la robe, le squelette, les animations
+et les réglages d’import dans le domaine public sous CC0 1.0 Universel,
+dans toute la mesure permise par la loi.
+https://creativecommons.org/publicdomain/zero/1.0/

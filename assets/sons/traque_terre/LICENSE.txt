@@ -1,0 +1,8 @@
+Fichier : traque_terre.ogg
+Auteur : Kenney
+URL : https://kenney.nl/assets/impact-sounds
+Licence : CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Source : footstep_carpet_002.ogg
+Adaptation : extrait, filtrage, mixage et conversion Ogg Vorbis.
+SHA-256 : 56b21276f8e539f05457815f54ea998e7633318ee3326af863594df9f1328b36

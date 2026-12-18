@@ -1,0 +1,22 @@
+Velours 3D — Miso & Ronce
+Création originale du lot Miso, 13 décembre 2026
+
+CC0 1.0 Universel (CC0 1.0)
+SPDX-License-Identifier: CC0-1.0
+
+Dans toute la mesure permise par la loi, les auteurs renoncent à leurs
+droits d'auteur et droits voisins sur les créations originales de ce dépôt
+et les placent dans le domaine public sous CC0 1.0 Universel. Cette mise à
+disposition couvre les scripts, les modèles, les robes, le squelette,
+les animations, les réglages, les rendus et la documentation.
+
+https://creativecommons.org/publicdomain/zero/1.0/
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+Référence de comparaison
+Le chat de Vuena visible dans renders/comparison.png est issu de Cute Pets
+& Wildlife FREE Sample, également sous CC0 1.0. Son GLB est externe au
+dépôt. Les modèles Miso et Ronce sont générés intégralement par script.
+
+https://github.com/Vuena/free-low-poly-animals-cc0/blob/5193189ee05866edf554a73e01536f533e65d24b/GLB/animal_cat.glb
+https://github.com/Vuena/free-low-poly-animals-cc0/blob/5193189ee05866edf554a73e01536f533e65d24b/LICENSE.txt

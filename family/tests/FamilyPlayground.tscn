@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://family/tests/playground.gd" id="1"]
+
+[node name="FamilyPlayground" type="Node3D"]
+script = ExtResource("1")
+
+[node name="Camera" type="Camera3D" parent="."]
+near = 0.02
+current = true
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-38, 42, 0)
+light_color = Color(1, 0.86, 0.65, 1)
+light_energy = 2.0
+shadow_enabled = true
+shadow_bias = 0.03
+shadow_normal_bias = 0.45
+directional_shadow_max_distance = 12.0
+light_angular_distance = 2.5

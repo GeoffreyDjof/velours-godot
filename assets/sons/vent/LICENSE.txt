@@ -1,0 +1,8 @@
+Fichier : vent.ogg
+Auteur : Thimras
+URL : https://opengameart.org/content/park-ambiences
+Licence : CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Source : park_ambience_wind.wav
+Adaptation : extrait, filtrage, mixage et conversion Ogg Vorbis.
+SHA-256 : 9f8c667facd9c611ca7316bd6b1114344d1478130dc172b978ddf4433850890c

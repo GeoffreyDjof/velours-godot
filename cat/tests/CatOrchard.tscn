@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://world/World.tscn" id="1_world"]
+[ext_resource type="PackedScene" path="res://cat/Cat.tscn" id="2_cat"]
+[ext_resource type="Script" path="res://cat/tests/orchard_demo.gd" id="3_demo"]
+
+[node name="CatOrchard" type="Node3D"]
+script = ExtResource("3_demo")
+
+[node name="World" parent="." instance=ExtResource("1_world")]
+
+[node name="Cat" parent="." instance=ExtResource("2_cat")]
+position = Vector3(-22.4, 0.01, -7.8)

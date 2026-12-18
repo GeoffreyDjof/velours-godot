@@ -1,0 +1,8 @@
+Fichier : merle.ogg
+Auteur : Sacha.Julien
+URL : https://freesound.org/people/Sacha.Julien/sounds/725332/
+Licence : CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Source : 725332.mp3
+Adaptation : extrait, filtrage, mixage et conversion Ogg Vorbis.
+SHA-256 : ca7d5f2dc0429001499a416faa33080b6667a780ba6187635ff7e78af8f52ea8

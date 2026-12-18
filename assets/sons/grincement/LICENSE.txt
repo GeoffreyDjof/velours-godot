@@ -1,0 +1,8 @@
+Fichier : grincement.ogg
+Auteur : Kenney
+URL : https://kenney.nl/assets/rpg-audio
+Licence : CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Source : creak1.ogg
+Adaptation : extrait, filtrage, mixage et conversion Ogg Vorbis.
+SHA-256 : 6ba107e7617d09a26a2e394c0c549a43189418beef3afac2e6f48838245faf3b

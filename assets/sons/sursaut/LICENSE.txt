@@ -1,0 +1,8 @@
+Fichier : sursaut.ogg
+Auteur : Sadiquecat
+URL : https://freesound.org/people/Sadiquecat/sounds/812297/
+Licence : CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Source : 812297.mp3
+Adaptation : extrait, filtrage, mixage et conversion Ogg Vorbis.
+SHA-256 : dd2673932e4b5081f09c4c379257578ca8e008ee1087a0742d232ab82d51a3a6

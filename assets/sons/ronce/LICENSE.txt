@@ -1,0 +1,8 @@
+Fichier : ronce.ogg
+Auteur : Kerzoven
+URL : https://opengameart.org/content/cat-purr-meow
+Licence : CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Source : cat_mewpurr2.wav
+Adaptation : extrait, filtrage, mixage et conversion Ogg Vorbis.
+SHA-256 : 55bfcc32ef3e168ab27e2928063ba75f11e4c0190a429852b904f3b82ffaab61

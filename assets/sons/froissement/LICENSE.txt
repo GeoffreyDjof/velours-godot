@@ -1,0 +1,8 @@
+Fichier : froissement.ogg
+Auteur : Kenney
+URL : https://kenney.nl/assets/rpg-audio
+Licence : CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Source : cloth2.ogg
+Adaptation : extrait, filtrage, mixage et conversion Ogg Vorbis.
+SHA-256 : 72c4107f5cbc5a79ab5543b4bf0bef64bb54bada532dc63bf4d5623f6edf03f2

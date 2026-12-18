@@ -1,0 +1,297 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://ui/hud.gd" id="1"]
+[ext_resource type="Script" path="res://ui/subtitles.gd" id="2"]
+[ext_resource type="Script" path="res://ui/night.gd" id="3"]
+[ext_resource type="Shader" path="res://ui/shade.gdshader" id="4"]
+[ext_resource type="Script" path="res://ui/prompts.gd" id="5"]
+
+[sub_resource type="StyleBoxFlat" id="Caption"]
+content_margin_left = 22.0
+content_margin_top = 9.0
+content_margin_right = 22.0
+content_margin_bottom = 10.0
+bg_color = Color(0.0549, 0.1255, 0.1451, 0.87)
+border_width_left = 3
+border_color = Color(0.9216, 0.7608, 0.4471, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 4
+
+[sub_resource type="Theme" id="Hints"]
+Label/colors/font_color = Color(1, 0.9647, 0.8706, 1)
+Label/font_sizes/font_size = 27
+Label/styles/normal = SubResource("Caption")
+
+[sub_resource type="SystemFont" id="Serif"]
+font_names = PackedStringArray("Georgia", "Noto Serif", "DejaVu Serif")
+font_italic = true
+
+[sub_resource type="SystemFont" id="SmallCaps"]
+font_weight = 600
+spacing_glyph = 3
+
+[sub_resource type="ShaderMaterial" id="Bottom"]
+shader = ExtResource("4")
+
+[sub_resource type="ShaderMaterial" id="Left"]
+shader = ExtResource("4")
+shader_parameter/menu = true
+
+[node name="Hud" type="CanvasLayer" groups=["hud"]]
+process_mode = 3
+layer = 10
+script = ExtResource("1")
+
+[node name="Prompts" type="CenterContainer" parent="."]
+process_mode = 1
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_top = -32.0
+offset_bottom = -32.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+theme = SubResource("Hints")
+script = ExtResource("5")
+
+[node name="catch" type="Label" parent="Prompts"]
+visible = false
+layout_mode = 2
+text = "E · attraper"
+
+[node name="push" type="Label" parent="Prompts"]
+visible = false
+layout_mode = 2
+text = "E · pousser"
+
+[node name="jump" type="Label" parent="Prompts"]
+visible = false
+layout_mode = 2
+text = "Espace · sauter"
+
+[node name="jump_long" type="Label" parent="Prompts"]
+visible = false
+layout_mode = 2
+text = "Espace maintenu · sauter"
+
+[node name="meow" type="Label" parent="Prompts"]
+visible = false
+layout_mode = 2
+text = "M · miauler"
+
+[node name="stalk" type="Label" parent="Prompts"]
+visible = false
+layout_mode = 2
+text = "C · se tapir"
+
+[node name="sleep" type="Label" parent="Prompts"]
+visible = false
+layout_mode = 2
+text = "E maintenu · dormir"
+
+[node name="Subtitles" type="VBoxContainer" parent="."]
+process_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_top = -98.0
+offset_bottom = -98.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+theme_override_constants/separation = 6
+script = ExtResource("2")
+
+[node name="Top" type="Label" parent="Subtitles"]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 0.9647, 0.8706, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("Caption")
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Bottom" type="Label" parent="Subtitles"]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 0.9647, 0.8706, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("Caption")
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="AtPaws" type="Label" parent="."]
+visible = false
+theme = SubResource("Hints")
+mouse_filter = 2
+horizontal_alignment = 1
+
+[node name="Black" type="ColorRect" parent="."]
+visible = false
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 0, 0, 1)
+mouse_filter = 2
+
+[node name="Card" type="Label" parent="Black"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_colors/font_color = Color(1, 0.965, 0.875, 1)
+theme_override_fonts/font = SubResource("Serif")
+theme_override_font_sizes/font_size = 66
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Memory" type="ColorRect" parent="."]
+visible = false
+material = SubResource("Bottom")
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Day" type="Label" parent="Memory"]
+unique_name_in_owner = true
+offset_left = 760.0
+offset_top = 760.0
+offset_right = 1160.0
+offset_bottom = 816.0
+theme_override_colors/font_color = Color(0.9216, 0.7608, 0.4471, 1)
+theme_override_fonts/font = SubResource("SmallCaps")
+theme_override_font_sizes/font_size = 22
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("3")
+
+[node name="Phrase" type="Label" parent="Memory"]
+unique_name_in_owner = true
+offset_top = 820.0
+offset_right = 1920.0
+offset_bottom = 914.0
+theme_override_colors/font_color = Color(1, 0.9647, 0.8706, 1)
+theme_override_colors/font_shadow_color = Color(0.01, 0.05, 0.07, 0.8)
+theme_override_constants/shadow_offset_y = 3
+theme_override_fonts/font = SubResource("Serif")
+theme_override_font_sizes/font_size = 54
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Menu" type="ColorRect" parent="."]
+visible = false
+material = SubResource("Left")
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Moon" type="Control" parent="Menu"]
+offset_left = 210.0
+offset_top = 254.0
+offset_right = 610.0
+offset_bottom = 326.0
+script = ExtResource("3")
+title = true
+
+[node name="Title" type="Label" parent="Menu"]
+offset_left = 80.0
+offset_top = 328.0
+offset_right = 740.0
+offset_bottom = 468.0
+theme_override_colors/font_color = Color(1, 0.9647, 0.8706, 1)
+theme_override_fonts/font = SubResource("Serif")
+theme_override_font_sizes/font_size = 112
+text = "Velours"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CurrentSeed" type="Label" parent="Menu"]
+unique_name_in_owner = true
+offset_left = 80.0
+offset_top = 486.0
+offset_right = 740.0
+offset_bottom = 522.0
+theme_override_colors/font_color = Color(0.9216, 0.7608, 0.4471, 1)
+theme_override_fonts/font = SubResource("SmallCaps")
+theme_override_font_sizes/font_size = 19
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Choices" type="VBoxContainer" parent="Menu"]
+unique_name_in_owner = true
+offset_left = 211.0
+offset_top = 582.0
+offset_right = 609.0
+theme_override_constants/separation = 22
+
+[node name="Morning" type="Button" parent="Menu/Choices"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(398, 76)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 28
+
+[node name="Resume" type="Button" parent="Menu/Choices"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(398, 76)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 26
+text = "Reprendre à l’âge…"
+
+[node name="Ages" type="VBoxContainer" parent="Menu"]
+unique_name_in_owner = true
+visible = false
+offset_left = 211.0
+offset_top = 556.0
+offset_right = 609.0
+theme_override_constants/separation = 12
+
+[node name="Change" type="Button" parent="Menu/Choices"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(398, 76)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 28
+
+[node name="Editor" type="VBoxContainer" parent="Menu"]
+unique_name_in_owner = true
+visible = false
+offset_left = 211.0
+offset_top = 582.0
+offset_right = 609.0
+theme_override_constants/separation = 22
+
+[node name="SeedField" type="LineEdit" parent="Menu/Editor"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(398, 76)
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+theme_override_colors/font_color = Color(1, 0.9647, 0.8706, 1)
+theme_override_colors/font_placeholder_color = Color(0.8, 0.86, 0.85, 1)
+placeholder_text = "Graine ou hasard"
+virtual_keyboard_type = 2
+max_length = 20
+
+[node name="Buttons" type="HBoxContainer" parent="Menu/Editor"]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="Back" type="Button" parent="Menu/Editor/Buttons"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(190, 76)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 26
+
+[node name="Play" type="Button" parent="Menu/Editor/Buttons"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(190, 76)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 26

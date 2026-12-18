@@ -1,0 +1,8 @@
+Fichier : traque_herbe.ogg
+Auteur : Kenney
+URL : https://kenney.nl/assets/impact-sounds
+Licence : CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Source : footstep_grass_002.ogg
+Adaptation : extrait, filtrage, mixage et conversion Ogg Vorbis.
+SHA-256 : bb836ef75233c702384e92539fa93dff97d2468068b70f4a612289c0c439fe33

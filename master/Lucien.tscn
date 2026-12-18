@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/humains/lucien/fermier.glb" id="1"]
+[ext_resource type="Script" path="res://master/baker.gd" id="2"]
+[ext_resource type="Script" path="res://master/lucien.gd" id="3"]
+
+[node name="Lucien" type="Node3D" groups=["lucien"]]
+script = ExtResource("3")
+
+[node name="Boulanger" type="Node3D" parent="."]
+script = ExtResource("2")
+
+[node name="Modele" parent="Boulanger" instance=ExtResource("1")]
+rotation = Vector3(0, -1.5707963, 0)
+position = Vector3(-0.02, 0.01, -0.09)

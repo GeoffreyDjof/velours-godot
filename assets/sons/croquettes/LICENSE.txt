@@ -1,0 +1,8 @@
+Fichier : croquettes.ogg
+Auteur : Tito et StarNinjas
+URL : https://opengameart.org/content/7-eating-crunches
+Licence : CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Source : crunch.4.ogg, crunch.3.ogg
+Adaptation : extrait, filtrage, mixage et conversion Ogg Vorbis.
+SHA-256 : 2fbc6009b21d60ec96561d7d42c24b4bc63b412ab59b54860512873c90a4c422

@@ -1,0 +1,8 @@
+Fichier : oiseaux.ogg
+Auteur : Thimras
+URL : https://opengameart.org/content/park-ambiences
+Licence : CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Source : park_ambience_birds.wav
+Adaptation : extrait, filtrage, mixage et conversion Ogg Vorbis.
+SHA-256 : 0431c6aaa6e80eada89d03458ad28c0812a46282717a5864f3e269dc3277a98e

@@ -1,0 +1,75 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://qa/sandbox.gd" id="1_sandbox"]
+[ext_resource type="PackedScene" path="res://assets/chats/vuena/vuena.glb" id="2_miso"]
+
+[sub_resource type="ProceduralSkyMaterial" id="SkyMaterial"]
+sky_top_color = Color(0.23, 0.47, 0.72, 1)
+sky_horizon_color = Color(0.86, 0.9, 0.92, 1)
+sky_curve = 0.09
+ground_horizon_color = Color(0.86, 0.9, 0.92, 1)
+ground_bottom_color = Color(0.26, 0.4, 0.37, 1)
+
+[sub_resource type="Sky" id="Sky"]
+sky_material = SubResource("SkyMaterial")
+
+[sub_resource type="Environment" id="Morning"]
+background_mode = 2
+sky = SubResource("Sky")
+ambient_light_source = 2
+ambient_light_color = Color(0.76, 0.84, 0.99, 1)
+ambient_light_energy = 0.40
+tonemap_mode = 2
+ssao_enabled = true
+ssao_radius = 0.3
+ssao_intensity = 2.0
+
+[sub_resource type="StandardMaterial3D" id="Sage"]
+albedo_color = Color(0.5137, 0.6078, 0.3804, 1)
+roughness = 1.0
+
+[sub_resource type="PlaneMesh" id="Ground"]
+material = SubResource("Sage")
+size = Vector2(40, 40)
+
+[sub_resource type="BoxShape3D" id="Floor"]
+size = Vector3(40, 0.2, 40)
+
+[node name="Sandbox" type="Node3D"]
+script = ExtResource("1_sandbox")
+
+[node name="Ciel" type="WorldEnvironment" parent="."]
+environment = SubResource("Morning")
+
+[node name="Soleil" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-32, -19, 0)
+light_color = Color(1, 0.903, 0.755, 1)
+light_energy = 1.05
+shadow_enabled = true
+shadow_bias = 0.03
+shadow_normal_bias = 0.5
+directional_shadow_max_distance = 35.0
+
+[node name="Sol" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Surface" type="MeshInstance3D" parent="Sol"]
+mesh = SubResource("Ground")
+
+[node name="Collision" type="CollisionShape3D" parent="Sol"]
+position = Vector3(0, -0.1, 0)
+shape = SubResource("Floor")
+
+[node name="Miso" parent="." instance=ExtResource("2_miso")]
+scale = Vector3(0.607, 0.607, 0.607)
+
+[node name="Pivot" type="Node3D" parent="."]
+position = Vector3(0, 0.18, 0)
+rotation_degrees = Vector3(-6, 46, 0)
+
+[node name="Camera3D" type="Camera3D" parent="Pivot"]
+position = Vector3(0, 0, 0.95)
+current = true
+fov = 42.0
+near = 0.02

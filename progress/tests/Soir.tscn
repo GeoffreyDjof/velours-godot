@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://progress/tests/soir.gd" id="1"]
+[ext_resource type="PackedScene" path="res://world/World.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://cat/Cat.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://fauna/Fauna.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://audio/Soundscape.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://progress/Progress.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://ui/Hud.tscn" id="7"]
+
+[node name="Soir" type="Node3D"]
+script = ExtResource("1")
+
+[node name="World" parent="." instance=ExtResource("2")]
+
+[node name="Cat" parent="." instance=ExtResource("3")]
+
+[node name="Fauna" parent="." instance=ExtResource("4")]
+
+[node name="Soundscape" parent="." instance=ExtResource("5")]
+
+[node name="Progress" parent="." instance=ExtResource("6")]
+
+[node name="Hud" parent="." instance=ExtResource("7")]
+
+[connection signal="tree_entered" from="Cat" to="." method="_place_cat"]

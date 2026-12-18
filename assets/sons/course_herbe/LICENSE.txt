@@ -1,0 +1,8 @@
+Fichier : course_herbe.ogg
+Auteur : Kenney
+URL : https://kenney.nl/assets/impact-sounds
+Licence : CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Source : footstep_grass_001.ogg
+Adaptation : extrait, filtrage, mixage et conversion Ogg Vorbis.
+SHA-256 : 01fd2a8b90395e5d7267ece6eede31d2e5d1808aacc87194aa0970c5b377908f

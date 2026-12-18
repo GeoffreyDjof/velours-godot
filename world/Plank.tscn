@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://world/plank.gd" id="1"]
+
+[sub_resource type="BoxShape3D" id="box"]
+size = Vector3(1.32, 1.68, 0.09)
+
+[sub_resource type="StandardMaterial3D" id="wood"]
+albedo_color = Color(0.64, 0.39, 0.22, 1)
+
+[sub_resource type="BoxMesh" id="board"]
+material = SubResource("wood")
+size = Vector3(1.32, 1.68, 0.09)
+
+[node name="Planche" type="Node3D" groups=["interactable"]]
+script = ExtResource("1")
+
+[node name="Bascule" type="AnimatableBody3D" parent="."]
+sync_to_physics = false
+
+[node name="Collision" type="CollisionShape3D" parent="Bascule"]
+position = Vector3(0, 0.84, 0)
+shape = SubResource("box")
+
+[node name="Bois" type="MeshInstance3D" parent="Bascule"]
+position = Vector3(0, 0.84, 0)
+mesh = SubResource("board")
+
+[node name="Trace" type="Node3D" parent="."]
+visible = false

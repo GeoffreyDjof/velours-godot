@@ -1,0 +1,34 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://audio/soundscape.gd" id="1"]
+[ext_resource type="Script" path="res://audio/ambience.gd" id="2"]
+[ext_resource type="AudioStream" path="res://assets/sons/oiseaux/oiseaux.ogg" id="3"]
+[ext_resource type="AudioStream" path="res://assets/sons/merle/merle.ogg" id="4"]
+[ext_resource type="AudioStream" path="res://assets/sons/grillons/grillons.ogg" id="5"]
+[ext_resource type="AudioStream" path="res://assets/sons/vent/vent.ogg" id="6"]
+[ext_resource type="AudioStream" path="res://assets/sons/souffle/souffle.ogg" id="7"]
+
+[node name="Soundscape" type="Node" groups=["soundscape"]]
+script = ExtResource("1")
+
+[node name="Effets" type="Node" parent="."]
+
+[node name="Souffle" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("7")
+unit_size = 3.0
+max_distance = 10.0
+
+[node name="Ambiance" type="Node3D" parent="."]
+script = ExtResource("2")
+
+[node name="Oiseaux" type="AudioStreamPlayer3D" parent="Ambiance"]
+stream = ExtResource("3")
+
+[node name="Merle" type="AudioStreamPlayer3D" parent="Ambiance"]
+stream = ExtResource("4")
+
+[node name="Grillons" type="AudioStreamPlayer3D" parent="Ambiance"]
+stream = ExtResource("5")
+
+[node name="Vent" type="AudioStreamPlayer3D" parent="Ambiance"]
+stream = ExtResource("6")

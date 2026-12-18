@@ -1,0 +1,19 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://world/World.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://cat/Cat.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://master/Lucien.tscn" id="3"]
+[ext_resource type="Script" path="res://master/tests/sieste.gd" id="4"]
+
+[node name="Sieste" type="Node3D"]
+script = ExtResource("4")
+
+[node name="World" parent="." instance=ExtResource("1")]
+
+[node name="Cat" parent="." instance=ExtResource("2")]
+rotation = Vector3(0, -1.83, 0)
+
+[node name="Lucien" parent="." instance=ExtResource("3")]
+
+[node name="Camera" type="Camera3D" parent="."]
+fov = 34.0

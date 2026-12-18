@@ -1,0 +1,8 @@
+Fichier : reception.ogg
+Auteur : Kenney
+URL : https://kenney.nl/assets/impact-sounds
+Licence : CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Source : impactSoft_heavy_001.ogg
+Adaptation : extrait, filtrage, mixage et conversion Ogg Vorbis.
+SHA-256 : 546d09c4cdfd5df8eef6aff9b2bf3e1ac47b28a4dea2d85455a6374bc3f430e7

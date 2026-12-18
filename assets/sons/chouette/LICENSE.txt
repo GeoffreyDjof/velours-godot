@@ -1,0 +1,8 @@
+Fichier : chouette.ogg
+Auteur : Breviceps
+URL : https://freesound.org/people/Breviceps/sounds/465697/
+Licence : CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Source : 465697.mp3
+Adaptation : extrait, filtrage, mixage et conversion Ogg Vorbis.
+SHA-256 : ff721103385958ba1ea4837c5add2bc29beb530953d510e383c280fbdb9c15a9

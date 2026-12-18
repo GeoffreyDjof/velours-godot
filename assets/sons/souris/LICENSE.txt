@@ -1,0 +1,8 @@
+Fichier : souris.ogg
+Auteur : AntumDeluge
+URL : https://opengameart.org/content/mouse-imitation
+Licence : CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Source : mouse-2.wav
+Adaptation : extrait, filtrage, mixage et conversion Ogg Vorbis.
+SHA-256 : e9808597002988a660b20dc644f17c2ccd76b7b98879caad905b79061685ee32

@@ -1,0 +1,8 @@
+Fichier : bond.ogg
+Auteur : Kenney
+URL : https://kenney.nl/assets/impact-sounds
+Licence : CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Source : impactSoft_medium_001.ogg
+Adaptation : extrait, filtrage, mixage et conversion Ogg Vorbis.
+SHA-256 : 2af00a53a799ef27e07217924d99b771f8d98df007b832208eaab0ffd6a6a5de

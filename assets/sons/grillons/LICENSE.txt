@@ -1,0 +1,8 @@
+Fichier : grillons.ogg
+Auteur : syncopika
+URL : https://opengameart.org/content/cricket-sounds
+Licence : CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Source : cricketsounds090613.wav
+Adaptation : extrait, filtrage, mixage et conversion Ogg Vorbis.
+SHA-256 : 61f6368dfcf54b0cf3965908a73dab86b1023a9c7a32f3547ec7603a8568fe5e

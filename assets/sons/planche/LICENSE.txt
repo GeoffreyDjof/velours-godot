@@ -1,0 +1,8 @@
+Fichier : planche.ogg
+Auteur : Kenney
+URL : https://kenney.nl/assets/impact-sounds
+Licence : CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Source : impactWood_heavy_002.ogg
+Adaptation : extrait, filtrage, mixage et conversion Ogg Vorbis.
+SHA-256 : 2f4e3a72551c3370165a0a138a94a34ebd92db850da4985df6333e50f0de257d

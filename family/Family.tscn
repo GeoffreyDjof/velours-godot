@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://family/family.gd" id="1"]
+
+[node name="Family" type="Node3D" groups=["family"]]
+script = ExtResource("1")
